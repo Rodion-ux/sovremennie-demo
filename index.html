@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; font-src 'self' file:; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>Сайты, графика, печать и разработка для бизнеса — Современные</title>
+<meta name="description" content="Дизайн-ателье «Современные». Доработка сайтов, баннеры, карточки товаров, макеты для печати и прототипы веб-сервисов. Выберите задачу или опишите свою.">
+<link rel="icon" href="assets/initial-2.svg">
+<link rel="stylesheet" href="screens.css">
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="landing.css">
+<script defer src="catalog.js"></script>
+<script defer src="search.js"></script>
+<script defer src="screen.js"></script>
+<script defer src="brief.js"></script>
+<script defer src="assets/sculpture.js"></script>
+</head>
+<body class="swiss cut">
+<main>
+<div class="shell" id="top">
+<header><img class="logo" src="assets/word-2.svg" alt="Современные"><button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button><nav id="nav" aria-label="Разделы сайта"><button data-panel="catalog">Услуги</button><button data-panel="process">Как работаем</button><button data-panel="faq">Вопросы</button></nav><button data-panel="help" class="advice">Нужен совет <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></header>
+<div class="hero">
+  <section>
+    <p class="kicker">Дизайн-ателье для бизнеса</p>
+    <h1>Сайты, графика<br>и веб-сервисы</h1>
+    <p class="lead">Доработаем сайт, подготовим макет к&nbsp;печати или соберём прототип сервиса. Цену и&nbsp;срок согласуем заранее.</p>
+    <div class="actions"><button class="primary" data-panel="catalog">Выбрать задачу<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12H22M13 3l9 9-9 9"/></svg></button><button class="secondary" data-task="custom">Описать свою<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+  </section>
+  <figure class="sculpture"><img src="assets/fan.svg" width="599" height="568" alt=""></figure>
+</div>
+<div class="categories"><button data-panel="catalog" data-group="web"><span class="shape shape-0"></span>Сайты и графика<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button><button data-panel="catalog" data-group="print"><span class="shape shape-1"></span>Печать<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button><button data-panel="catalog" data-group="dev"><span class="shape shape-2"></span>Разработка и вайбкод<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</div>
+<section class="catalog region" id="catalog" aria-labelledby="catalog-title">
+ <div class="bound">
+  <div class="section-head">
+   <div><h2 id="catalog-title" tabindex="-1">Выберите задачу</h2>
+   <p>Можно без ТЗ. Уточним, что понадобится для работы, что вы получите и от чего зависят цена и срок.</p></div>
+   <button class="primary" data-task="custom">Описать свою задачу <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button>
+  </div>
+  <div class="tools">
+   <div class="filters" role="group" aria-label="Направление">
+    <button data-filter="all" aria-pressed="true">Все</button>
+    <button data-filter="web" aria-pressed="false">Сайты и графика</button>
+    <button data-filter="print" aria-pressed="false">Печать</button>
+    <button data-filter="dev" aria-pressed="false">Разработка и вайбкод</button>
+   </div>
+   <div class="search">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
+    <input type="search" placeholder="Например, заменить фото" id="query" aria-label="Поиск по задачам" spellcheck="false" autocomplete="off" maxlength="100">
+    <button hidden id="clear" aria-label="Очистить поиск">×</button>
+   </div>
+  </div>
+  <div class="search-hints"><span>Попробуйте</span><button>Лендинг</button><button>Афиша</button><button>Карточка товара</button><button>Онлайн-запись</button></div>
+  <div class="catalog-meta"><span id="count" role="status"></span><button class="inline" data-panel="help">Нужен совет <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+  <div class="task-grid" id="tasks">
+<article class="task key-task" id="task-site" data-category="web" data-sample="web">
+ <img class="task-icon" src="assets/site.svg" width="48" height="48" alt=""><img src="assets/feature-site.svg" class="art" width="210" height="190" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Доработка сайта — подробнее" aria-haspopup="dialog" aria-controls="info">Доработка сайта</button></h3>
+ <p>Заменим фото, текст или целый блок на действующей странице.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Сверим изменения со списком правок и проверим страницу на компьютере и телефоне. Новую структуру сайта обсудим отдельно.</p><h4>Что подготовить</h4><p>Адрес страницы, список изменений и новые материалы.</p></div>
+ <div class="task-end"><button class="example-link" data-show="web" aria-label="Пример — Доработка сайта">Пример ↓</button><button class="start" data-task="site" aria-label="Обсудить задачу — Доработка сайта">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task key-task" id="task-print" data-category="print" data-sample="print">
+ <img class="task-icon" src="assets/print.svg" width="48" height="48" alt=""><img src="assets/feature-print.svg" class="art" width="210" height="190" alt="">
+ <span class="service">Печать</span>
+ <h3><button class="expand" aria-label="Макет для типографии — подробнее" aria-haspopup="dialog" aria-controls="info">Макет для типографии</button></h3>
+ <p>Подготовим файл по требованиям типографии. Печать тиража в услугу не входит.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Проверим поля, вылеты, цветовой профиль, шрифты и разрешение изображений. Экспортируем готовый файл.</p><h4>Что подготовить</h4><p>Исходный макет, размер изделия и требования типографии, если они есть.</p></div>
+ <div class="task-end"><button class="example-link" data-show="print" aria-label="Пример — Макет для типографии">Пример ↓</button><button class="start" data-task="print" aria-label="Обсудить задачу — Макет для типографии">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task key-task" id="task-code" data-category="dev" data-sample="dev">
+ <img class="task-icon" src="assets/code.svg" width="48" height="48" alt=""><img src="assets/feature-code.svg" class="art" width="210" height="190" alt="">
+ <span class="service">Разработка и вайбкод</span>
+ <h3><button class="expand" aria-label="Прототип или сервис — подробнее" aria-haspopup="dialog" aria-controls="info">Прототип или сервис</button></h3>
+ <p>Нужна запись или расчёт заказа? Обсудим, что проверить в прототипе и как перейти к запуску.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Выберем один сценарий, например расчёт заказа. Обсудим, где пригодится вайбкодинг — разработка с помощью ИИ. Состав разработки, интеграции и запуск согласуем отдельно.</p><h4>Что подготовить</h4><p>Кто будет пользоваться сервисом и что этот человек должен сделать. Можно описать словами.</p></div>
+ <div class="task-end"><button class="example-link" data-show="dev" aria-label="Пример — Прототип или сервис">Пример ↓</button><button class="start" data-task="code" aria-label="Обсудить задачу — Прототип или сервис">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-banner" data-category="web" data-sample="">
+ <img class="task-icon" src="assets/banner.svg" width="48" height="48" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Баннеры и тексты — подробнее" aria-haspopup="dialog" aria-controls="info">Баннеры и тексты</button></h3>
+ <p>Подготовим сообщение и макет под формат рекламной площадки.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Расставим акценты, отредактируем текст, адаптируем графику. Количество форматов уточним до оценки.</p><h4>Что подготовить</h4><p>Площадку, требования к размерам, предложение и материалы бренда.</p></div>
+ <div class="task-end"><button class="start" data-task="banner" aria-label="Обсудить задачу — Баннеры и тексты">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-market" data-category="web" data-sample="market">
+ <img class="task-icon" src="assets/market.svg" width="48" height="48" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Карточки товаров — подробнее" aria-haspopup="dialog" aria-controls="info">Карточки товаров</button></h3>
+ <p>Выделим преимущества товара на обложке и слайдах для маркетплейса.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Соберём композицию из фото, характеристик и коротких подписей. Загрузку карточек и фотосъёмку обсудим отдельно.</p><h4>Что подготовить</h4><p>Название площадки, фотографии, характеристики товара и примеры, если они есть.</p></div>
+ <div class="task-end"><button class="example-link" data-show="market" aria-label="Пример — Карточки товаров">Пример ↓</button><button class="start" data-task="market" aria-label="Обсудить задачу — Карточки товаров">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-layout" data-category="web" data-sample="web">
+ <img class="task-icon" src="assets/layout.svg" width="48" height="48" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Вёрстка страниц — подробнее" aria-haspopup="dialog" aria-controls="info">Вёрстка страниц</button></h3>
+ <p>Перенесём макет в адаптивную страницу или исправим вёрстку на телефоне.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Согласуем блоки и размеры экранов, сверим результат с макетом. Подключение к системе управления сайтом оценим отдельно.</p><h4>Что подготовить</h4><p>Макет или адрес страницы, название платформы и пример проблемы.</p></div>
+ <div class="task-end"><button class="example-link" data-show="web" aria-label="Пример — Вёрстка страниц">Пример ↓</button><button class="start" data-task="layout" aria-label="Обсудить задачу — Вёрстка страниц">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-speed" data-category="web" data-sample="">
+ <img class="task-icon" src="assets/speed.svg" width="48" height="48" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Структура и скорость сайта — подробнее" aria-haspopup="dialog" aria-controls="info">Структура и скорость сайта</button></h3>
+ <p>Покажем, где посетитель теряется или что замедляет загрузку страницы.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Пройдём выбранный путь, составим список проблем и расставим правки по приоритету. Внедрение — отдельная задача.</p><h4>Что подготовить</h4><p>Ссылку на сайт, устройство и описание того, что не получается.</p></div>
+ <div class="task-end"><button class="start" data-task="speed" aria-label="Обсудить задачу — Структура и скорость сайта">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-ads" data-category="web" data-sample="">
+ <img class="task-icon" src="assets/ads.svg" width="48" height="48" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Подготовка к рекламе — подробнее" aria-haspopup="dialog" aria-controls="info">Подготовка к рекламе</button></h3>
+ <p>Проверим посадочную страницу или соберём ссылки с UTM-метками.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Сверим предложение на странице с объявлением, проверим переходы и параметры ссылок. Запуск и ведение кампании сюда не входят.</p><h4>Что подготовить</h4><p>Площадку, ссылку на страницу и текст объявления.</p></div>
+ <div class="task-end"><button class="start" data-task="ads" aria-label="Обсудить задачу — Подготовка к рекламе">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-paper" data-category="print" data-sample="print">
+ <img class="task-icon" src="assets/paper.svg" width="48" height="48" alt="">
+ <span class="service">Печать</span>
+ <h3><button class="expand" aria-label="Правки в макете — подробнее" aria-haspopup="dialog" aria-controls="info">Правки в макете</button></h3>
+ <p>Обновим цены, текст, логотип или иллюстрации в готовой вёрстке.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Внесём согласованные изменения и проверим, не сместились ли соседние элементы. Подготовку к печати можно добавить после уточнения требований.</p><h4>Что подготовить</h4><p>Текущую версию, список правок и новые материалы.</p></div>
+ <div class="task-end"><button class="example-link" data-show="print" aria-label="Пример — Правки в макете">Пример ↓</button><button class="start" data-task="paper" aria-label="Обсудить задачу — Правки в макете">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-structure" data-category="print" data-sample="">
+ <img class="task-icon" src="assets/structure.svg" width="48" height="48" alt="">
+ <span class="service">Печать</span>
+ <h3><button class="expand" aria-label="Буклеты и презентации — подробнее" aria-haspopup="dialog" aria-controls="info">Буклеты и презентации</button></h3>
+ <p>Перестроим порядок страниц, чтобы читатель быстрее нашёл главное.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Предложим структуру, заголовки и ключевые акценты. Полную перевёрстку согласуем отдельно.</p><h4>Что подготовить</h4><p>Существующий документ, аудиторию и главное сообщение.</p></div>
+ <div class="task-end"><button class="start" data-task="structure" aria-label="Обсудить задачу — Буклеты и презентации">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-image" data-category="print" data-sample="print">
+ <img class="task-icon" src="assets/image.svg" width="48" height="48" alt="">
+ <span class="service">Печать</span>
+ <h3><button class="expand" aria-label="Изображения для печати — подробнее" aria-haspopup="dialog" aria-controls="info">Изображения для печати</button></h3>
+ <p>Подгоним фото или иллюстрацию под размер и расположение в макете.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Проверим разрешение, кадрируем изображение и внесём оговорённые правки. Создание иллюстрации с нуля обсудим отдельно.</p><h4>Что подготовить</h4><p>Исходное изображение или описание идеи, размер и место размещения.</p></div>
+ <div class="task-end"><button class="example-link" data-show="print" aria-label="Пример — Изображения для печати">Пример ↓</button><button class="start" data-task="image" aria-label="Обсудить задачу — Изображения для печати">Обсудить<span>задачу</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-help-web" data-category="web" data-sample="">
+ <img class="task-icon" src="assets/help.svg" width="48" height="48" alt="">
+ <span class="service">Сайты и графика</span>
+ <h3><button class="expand" aria-label="Совет по сайту и рекламе — подробнее" aria-haspopup="dialog" aria-controls="info">Совет по сайту и рекламе</button></h3>
+ <p>Поможем понять, что стоит менять первым — страницу, баннер или карточку.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Разберём, что должен сделать посетитель, и предложим следующий шаг. Подробный аудит и реализация обсуждаются отдельно.</p><h4>Что подготовить</h4><p>Опишите, что сейчас мешает получить нужный результат.</p></div>
+ <div class="task-end"><button class="start" data-task="help-web" aria-label="Задать вопрос — Совет по сайту и рекламе">Задать вопрос <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-help-print" data-category="print" data-sample="">
+ <img class="task-icon" src="assets/help.svg" width="48" height="48" alt="">
+ <span class="service">Печать</span>
+ <h3><button class="expand" aria-label="Совет по печати — подробнее" aria-haspopup="dialog" aria-controls="info">Совет по печати</button></h3>
+ <p>Поможем выбрать формат и подскажем, что уточнить у типографии.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Обсудим назначение материала, условия использования и возможные форматы. Производство и подготовка файла — отдельные задачи.</p><h4>Что подготовить</h4><p>Расскажите, кому и где будете показывать материал.</p></div>
+ <div class="task-end"><button class="start" data-task="help-print" aria-label="Задать вопрос — Совет по печати">Задать вопрос <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+<article class="task" id="task-help-dev" data-category="dev" data-sample="">
+ <img class="task-icon" src="assets/help.svg" width="48" height="48" alt="">
+ <span class="service">Разработка и вайбкод</span>
+ <h3><button class="expand" aria-label="Совет по разработке — подробнее" aria-haspopup="dialog" aria-controls="info">Совет по разработке</button></h3>
+ <p>Разберём, что проверить на прототипе до разработки сервиса.</p>
+ <div class="task-info" hidden><h4>Что входит</h4><p>Выделим ключевое действие пользователя и обсудим, как его проверить. Техническое задание и реализацию оценим отдельно.</p><h4>Что подготовить</h4><p>Пример использования, ограничения или описание текущего продукта.</p></div>
+ <div class="task-end"><button class="start" data-task="help-dev" aria-label="Задать вопрос — Совет по разработке">Задать вопрос <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</article>
+  </div>
+  <div class="empty" hidden><h3>По этому запросу ничего не нашли</h3><p>Можно передать вопрос своими словами. Текст поиска уже будет в черновике.</p><button class="inline" id="reset">Сбросить фильтры</button><button class="inline" id="discuss-query" data-task="custom">Обсудить этот запрос <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+  <button hidden id="elsewhere"></button>
+  <div class="catalog-end"><button id="more" aria-controls="tasks" aria-expanded="false">Показать ещё 8 задач</button><button class="inline" data-panel="examples">Посмотреть примеры ↓</button></div>
+ </div>
+</section>
+<section class="examples region bound" id="examples" aria-labelledby="examples-title">
+ <div class="section-head"><h2 id="examples-title" tabindex="-1">Примеры задач</h2></div>
+ <p class="intro">Посмотрите, как посетитель выставки «Форма» выбирает сеанс, а организаторы готовят афишу и сувениры. Все примеры учебные.</p>
+ <div class="sample-choices" role="group" aria-label="Пример задачи">
+  <button data-example="web" aria-pressed="true">Сайт</button><button data-example="print" aria-pressed="false">Афиша</button><button data-example="dev" aria-pressed="false">Запись</button><button data-example="market" aria-pressed="false">Карточка товара</button><button data-example="calc" aria-pressed="false">Калькулятор</button>
+ </div>
+ <div class="showcase">
+  <div class="artboard">
+   <div class="scene phone" id="scene-web">
+    <div class="scene-center">
+     <div class="mock">
+      <div class="browser-bar"><i></i><i></i><i></i></div>
+      <div class="mock-page">
+       <div class="mininav"><strong>Ф / 01</strong><span>Выставка дизайна</span></div>
+       <div class="mock-cover">
+        <div><b>Форма</b><p>Выставка<br>предметного дизайна</p><button id="goto-session" class="mock-btn">Выбрать сеанс ↗</button></div>
+        <img src="assets/form.svg" width="640" height="580" alt="" loading="lazy">
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="demo-controls" role="group" aria-label="Сравнение вёрстки">
+     <button class="switch" data-version="before" aria-pressed="false">До</button>
+     <button class="switch" data-version="after" aria-pressed="true">После</button>
+     <button class="switch" data-version="desktop" aria-pressed="false">На компьютере</button>
+    </div>
+   </div>
+   <div class="scene" id="scene-print" hidden>
+    <div class="scene-center"><div class="poster-art">
+     <div class="sheet"><span>Ф / 01</span><span>Предметный<br>дизайн</span></div>
+     <div class="sheet front"><b>Форма</b><img src="assets/form.svg" width="640" height="580" alt="" loading="lazy"><span>Выставка<br>предметного дизайна</span><span>Ф / 01</span><i></i></div>
+    </div></div>
+    <button class="switch" id="bleed" aria-pressed="false">Показать линию реза</button>
+   </div>
+   <div class="scene" id="scene-dev" hidden>
+    <div class="scene-center"><div class="prototype">
+     <div class="ticket-name"><b>Форма</b><span>Демо</span></div>
+     <div class="counter">Гостей <button aria-label="Уменьшить число гостей" id="minus">−</button><output id="guests">2</output><button aria-label="Увеличить число гостей" id="plus">+</button></div>
+     <div class="sessions" role="group" aria-label="Выбор сеанса в примере"><button data-cap="1">12:00</button><button data-cap="3">15:00</button><button data-cap="6">18:00</button></div>
+     <p id="availability" role="status"></p>
+    </div></div>
+    <p class="try">Измените число гостей и выберите сеанс</p>
+   </div>
+   <div class="scene" id="scene-market" hidden>
+    <div class="scene-center">
+     <div class="product">
+      <div class="product-title">Блокнот <b>Форма</b></div>
+      <div class="book" aria-hidden="true"><b>Форма</b><img src="assets/form.svg" width="640" height="580" alt="" loading="lazy"><small>Ф / 01</small></div>
+      <div class="benefits">А5<br><span>формат</span><br>96<br><span>листов</span></div>
+     </div>
+    </div>
+    <button class="switch" id="plain" aria-pressed="false">Показать исходник</button>
+   </div>
+   <div class="scene" id="scene-calc" hidden>
+    <div class="scene-center">
+     <div class="prototype estimate">
+      <div class="ticket-name"><b>Тираж</b><span>Демо</span></div>
+      <label for="amount">Сколько нужно открыток?</label>
+      <div class="counter"><input type="number" inputmode="numeric" min="1" max="99999" step="1" id="amount" value="125"><span>шт.</span></div>
+      <div class="calculation"><div class="mini-print" aria-hidden="true"><i></i><i></i></div><output for="amount" id="sheets"></output></div>
+     </div>
+    </div>
+    <p class="try">На листе две открытки. Считаем без запаса.</p>
+   </div>
+  </div>
+  <div class="sample-copy">
+   <article id="copy-web"><h3>Запись с телефона</h3><p>В мобильной версии крупная иллюстрация вытесняет кнопку за край экрана.</p><p>Переносим иллюстрацию под кнопку. Сравните две версии и попробуйте выбрать сеанс в обновлённой.</p><button class="inline" data-task="layout" data-from="web">Обсудить вёрстку <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></article>
+   <article id="copy-print" hidden><h3>Афиша для типографии</h3><p>При обрезке лист может немного сдвинуться. Если фон заканчивается точно у края, появится белая полоса.</p><p>Продлеваем фон за линию реза и оставляем текст в безопасной зоне.</p><button class="inline" data-task="print" data-from="print">Подготовить макет <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></article>
+   <article id="copy-dev" hidden><h3>Сеанс для всей группы</h3><p>Посетителю нужны места для себя и друзей. Укажите число гостей — время, на которое мест не хватает, станет недоступным.</p><p>Так можно проверить логику в прототипе до подключения настоящего расписания.</p><button class="inline" data-task="code" data-from="dev">Обсудить прототип <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></article>
+   <article id="copy-market" hidden><h3>Обложка карточки товара</h3><p>По фото сложно понять, какого размера блокнот и сколько в нём листов.</p><p>Показываем формат и объём рядом с обложкой. Сравните с исходным вариантом.</p><button class="inline" data-task="market" data-from="market">Обсудить карточку <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></article>
+   <article id="copy-calc" hidden><h3>Расчёт заказа</h3><p>Организаторам нужно заказать бумагу под тираж. Две открытки помещаются на одном листе.</p><p>Введите тираж. Калькулятор покажет число целых листов и объяснит округление.</p><button class="inline" data-task="code" data-from="calc">Обсудить калькулятор <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></article>
+  </div>
+ </div>
+</section>
+<section class="process region" id="process" aria-labelledby="process-title">
+ <div class="bound split">
+  <div><h2 id="process-title" tabindex="-1">Как работаем</h2>
+   <div class="steps-art" aria-hidden="true"><img src="assets/layer.svg" alt=""><img src="assets/layer.svg" alt=""><img src="assets/layer.svg" alt=""></div>
+  </div>
+  <ol>
+   <li><span>01</span><div><h3>Уточняем задачу</h3><p>Опишите, что хотите изменить. Обсудим, какие материалы уже есть, что понадобится и в каком виде вы хотите получить результат.</p></div></li>
+   <li><span>02</span><div><h3>Согласуем цену и срок</h3><p>Определим, какие работы входят в оценку. До начала договоримся о стоимости, сроке, оплате и правках. Вы решаете, подходит ли вам предложение.</p></div></li>
+   <li><span>03</span><div><h3>Проверяем и передаём</h3><p>Вместе сверим результат с задачей. Например, проверим страницу на телефоне и компьютере или макет по требованиям типографии.</p></div></li>
+  </ol>
+ </div>
+</section>
+<section class="studio-info region bound split" id="about" aria-labelledby="about-title">
+ <div>
+  <h2 id="about-title" tabindex="-1">Об ателье</h2>
+  <p class="intro">Мы — Родион и Павел. Вместе делаем «Современные», дизайн-ателье для бизнеса.</p>
+  <p>Начать можно с одной правки или идеи сервиса. В первом разговоре разберём, что можно сделать с вашими материалами и что повлияет на оценку.</p>
+  <button class="inline" data-panel="help">Задать вопрос <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button>
+ </div>
+ <div class="reply">
+  <h3>Как может начаться разговор</h3>
+  <small>Учебный пример переписки</small>
+  <div class="request">Хочу обновить фотографии товаров на сайте. Что нужно для оценки?</div>
+  <div class="response">Покажите страницу и уточните, сколько карточек нужно обновить. Фотографии уже готовы или понадобится обработка?<br><br>В оценку включим замену фото и проверку на телефоне и компьютере. Обработку снимков обсудим отдельно.</div>
+ </div>
+</section>
+<section class="faq region bound split" id="faq" aria-labelledby="faq-title">
+ <div><h2 id="faq-title" tabindex="-1">Частые вопросы</h2><button class="inline" data-panel="help">Задать свой вопрос <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+ <div class="questions">
+  <details><summary>Как узнать стоимость и срок?</summary><p>Для сайта укажите страницы и список изменений, для печати — формат и требования типографии, для разработки — действие пользователя. По этим данным можно обсудить объём, стоимость и срок.</p></details>
+  <details><summary>Что делать, если нет готового ТЗ?</summary><p>Расскажите, что сейчас не получается у вас или у ваших клиентов. Например, «на телефоне не видно кнопку заказа». Нажмите «Нужен совет» и напишите вопрос без выбора услуги.</p></details>
+  <details><summary>Можно ли объединить несколько услуг?</summary><p>Да. Например, для запуска товара могут понадобиться карточка, баннер и изменения на сайте. В свободном описании перечислите материалы и укажите, что нужно в первую очередь.</p></details>
+  <details><summary>Что такое вайбкодинг?</summary><p>Это разработка с помощью ИИ. Например, можно собрать прототип калькулятора и проверить, понятно ли клиенту, как получить расчёт. Для запуска сервиса отдельно определим требования к коду, данным и интеграциям.</p></details>
+  <details><summary>Когда платить и сколько правок входит?</summary><p>Схему оплаты и число правок согласуем для конкретной задачи до старта. Если появятся новые требования, отдельно обсудим, как они повлияют на цену и срок. В демоверсии нет оплаты.</p></details>
+  <details><summary>Как передать исходники и связаться?</summary><p>Сейчас можно подготовить текст обращения и посмотреть, как он будет выглядеть в сообщении или письме. Контакты ещё не подключены. Не вводите личные данные, пароли и закрытые ссылки. Файлы здесь не загружаются.</p></details>
+ </div>
+</section>
+</main>
+<footer class="contact" id="contact">
+ <div class="bound">
+  <div class="invitation">
+   <div><h2>Обсудим задачу?</h2><p>Напишите, что хотите получить. Или просто задайте вопрос без анкеты.</p>
+    <div class="contact-actions"><button data-task="custom">Описать задачу <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button><button data-panel="help">Нужен совет <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+    <small>Демоверсия. Текст останется у вас. Почта и мессенджер пока не подключены.</small>
+   </div>
+   <img src="assets/ribbon.svg" alt="" width="720" height="545" loading="lazy">
+  </div>
+  <div class="foot"><img src="assets/word-2.svg" alt="Современные" width="214" height="26">
+   <div><a href="#catalog">Услуги</a><a href="#examples">Примеры</a><a href="#process">Как работаем</a><a href="#about">Об ателье</a><a href="#faq">Вопросы</a></div>
+   <a href="#top">Наверх ↑</a>
+  </div>
+ </div>
+</footer>
+<dialog id="info" aria-labelledby="info-title">
+  <button class="x" aria-label="Закрыть">×</button>
+  <img id="info-art" width="68" height="68" alt="">
+  <h2 id="info-title"></h2>
+  <div id="info-text"></div>
+  <div class="info-actions"><button class="inline" id="info-sample">Посмотреть пример ↓</button><button class="primary" id="proceed">Обсудить задачу <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></button></div>
+</dialog>
+<dialog id="brief" aria-labelledby="subject" aria-describedby="demo">
+ <div class="brief-top">
+  <h2 id="subject"></h2>
+  <button id="close" aria-label="Закрыть и очистить ответы">×</button>
+ </div>
+ <p id="demo">Демо без отправки. Не указывайте личные данные. При закрытии черновик удалится.</p>
+ <div class="brief-main">
+  <div id="question">
+   <fieldset id="options"><legend></legend><div class="picks"></div></fieldset>
+   <div class="field">
+    <label for="answer" id="prompt"></label>
+    <textarea id="answer" maxlength="1000" spellcheck="false" autocomplete="off" rows="4" aria-describedby="chars"></textarea>
+    <small id="chars"></small>
+   </div>
+   <div class="estimate-note">По описанию обсудим состав работы, материалы, цену и срок.</div>
+  </div>
+  <div id="letter">
+   <div class="letter-title"><h3 id="draft-title">Ваше сообщение</h3><button id="back">К ответам</button></div>
+   <div class="channels" role="group" aria-label="Формат обращения">
+    <button aria-pressed="true" data-channel="chat">Мессенджер</button>
+    <button aria-pressed="false" data-channel="email">Письмо</button>
+   </div>
+   <p id="mail-title" hidden></p>
+   <div id="live" class="preview"></div>
+   <label for="final" class="visually-hidden">Редактировать сообщение</label>
+   <textarea id="final" rows="9" hidden spellcheck="false" autocomplete="off"></textarea>
+   <p class="offline">Контакты ещё не подключены. Скопируйте текст, чтобы сохранить его у себя.</p>
+  </div>
+ </div>
+ <div class="brief-foot">
+  <span role="status" id="notice"></span>
+  <button class="primary" id="next">Проверить текст →</button>
+  <button class="primary" id="copy" hidden>Скопировать текст</button>
+ </div>
+</dialog>
+</body>
+</html>

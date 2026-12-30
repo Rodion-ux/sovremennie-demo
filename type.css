@@ -1,0 +1,14 @@
+@font-face{font-family:Manrope;src:url(fonts/Manrope.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:ModuleText;src:url(fonts/ModuleText.ttf);font-weight:580;font-display:swap}
+.cut{--font:Manrope;--ui:665;--tracking:-.017em;--heading:710;font-weight:510;letter-spacing:-.013em}
+.cut h1{font-family:ModuleText,Manrope,sans-serif;font-weight:580;letter-spacing:0}
+.cut .kicker{font-weight:700;letter-spacing:-.014em}
+header button,.actions button,.categories button,#next,dialog .primary{font-weight:var(--ui);letter-spacing:var(--tracking)}
+dialog{font-family:var(--font),Arial,sans-serif}
+dialog h2,dialog h3,#overlay button strong,legend,label:not(.choice){font-weight:var(--heading)}
+#overlay summary{font-weight:var(--ui)}
+
+/* На узких экранах сохраняем исходные переносы описания и высоту блока. */
+@media(max-width:389px){
+ .hero .lead{font-family:Onest,Arial,sans-serif;letter-spacing:-.008em;font-weight:450}
+}
